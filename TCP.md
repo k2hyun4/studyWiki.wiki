@@ -21,4 +21,21 @@
 ## TCP/IP
 * 데이터의 순서 유지, 유실 방지, 빠른 전송을 위한 네트워크 프로토콜
 ### 주요 성질
-1. 
+1. Connection oriented
+* 로컬-리모트 사이에 연결을 맺고 데이터를 주고 받는다.
+2. Bidirectional byte stream
+3. In-order delivery
+* 송수신 순서가 변경되지 않는다. 순서는 32-bit 정수 자료형을 이용해 표시한다.
+4. Reliability through ACK
+5. Flow control
+* 수신자가 자신이 받을 수 있는 바이트 수(사용하지 않은 버퍼 크기. receive window)를 송신자에게 전달, 
+송신자는 그만큼의 데이터를 전달한다.
+6. Congestion control
+* 송신자가 네트워크 정체를 방지하기 위해 유입되는 데이터양을 제한
+
+### 데이터 전송
+1. 레이어 구분
+* User(Application)
+* Kernel(File, Sockets, TCP, IP, Ethernet, Driver)
+* Device(NIC)
+- Host = User + Kernel
