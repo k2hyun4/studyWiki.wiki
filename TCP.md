@@ -13,4 +13,10 @@
 * 서버는 소켓 연결 close
 * 클라이언트는 못받은 데이터를 대비해 일정 시간 세션 유지. TIME_WAIT
 
+### Reference
+* http://asfirstalways.tistory.com/356
 
+## TCP/IP
+* 데이터의 순서 유지, 유실 방지, 빠른 전송을 위한 네트워크 프로토콜
+### 주요 성질
+1. 
