@@ -38,4 +38,4 @@
 * User(Application)
 * Kernel(File, Sockets, TCP, IP, Ethernet, Driver)
 * Device(NIC)
--- Host = User + Kernel
+** Host = User + Kernel
