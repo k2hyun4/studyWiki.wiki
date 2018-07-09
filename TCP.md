@@ -38,4 +38,8 @@
 * User(Application)
 * Kernel(File, Sockets, TCP, IP, Ethernet, Driver)
 * Device(NIC)
-** Host = User + Kernel
+
+2. Host = User + Kernel
+
+### Reference
+* https://d2.naver.com/helloworld/47667
